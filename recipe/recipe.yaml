@@ -1,6 +1,6 @@
 context:
   name: hybgensea
-  version: "0.4.0"
+  version: "0.4.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/hybgensea-${{ version }}.tar.gz
-  sha256: 525f21e64775c4aabab84b3dae8527263476fc8bc0f86bf3f021ee253547c289
+  sha256: 62e1a3fb91b5a4a6c98a687fcf7a47be9da9306baaf9c9b67efcf118253071d3
 
 build:
   number: 0
